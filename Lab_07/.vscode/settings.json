@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "my_func.h": "c",
+        "stdio.h": "c",
+        "my_strlen.h": "c"
+    }
+}
